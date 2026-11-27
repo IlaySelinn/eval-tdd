@@ -12,4 +12,6 @@ class PasswordValidator {
         assertThat(validator.isValid("Abc1*ef")).isFalse();
         assertThat(validator.isValid("Abc1@*fg")).isTrue();
     }
+
+
 }
